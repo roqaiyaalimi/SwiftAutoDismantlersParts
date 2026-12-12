@@ -387,11 +387,15 @@ This application is a functional academic prototype rather than a production-rea
 Stock-aware quantity management and automatic price calculations.
 
 
+
 ### Contact Us
 
 <img src="ContacUus.png" width="280">
 
 Business contact interface with phone, email and map integration.
+
+*Contact details partially masked for privacy.*
+
 
 
 
