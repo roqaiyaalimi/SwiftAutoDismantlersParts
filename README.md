@@ -389,15 +389,15 @@ Stock-aware quantity management and automatic price calculations.
 
 
 
+
 ### Contact Us
 
-
-![Contact Us](./ContacUus.png)
-
+<img src="contact-us.png" width="280">
 
 Business contact interface with phone, email and map integration.
 
 *Contact details partially masked for privacy.*
+
 
 
 
