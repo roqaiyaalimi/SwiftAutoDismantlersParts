@@ -389,7 +389,7 @@ Stock-aware quantity management and automatic price calculations.
 
 ### Contact Us
 
-<img src="contact-us.png" width="280">
+<img src="ContacUus.png" width="280">
 
 Business contact interface with phone, email and map integration.
 
