@@ -391,7 +391,9 @@ Stock-aware quantity management and automatic price calculations.
 
 ### Contact Us
 
-<img src="https://raw.githubusercontent.com/roqaiyaalimi/SwiftAutoDismantlersParts/main/ContacUs.png" width="280" alt="Contact Us">
+
+![Contact Us](./ContacUus.png)
+
 
 Business contact interface with phone, email and map integration.
 
