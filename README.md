@@ -387,6 +387,14 @@ This application is a functional academic prototype rather than a production-rea
 Stock-aware quantity management and automatic price calculations.
 
 
+### Contact Us
+
+<img src="contact-us.png" width="280">
+
+Business contact interface with phone, email and map integration.
+
+
+
 
 ## Repository Purpose
 
