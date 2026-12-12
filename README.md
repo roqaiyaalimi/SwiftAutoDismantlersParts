@@ -408,7 +408,7 @@ Business contact interface with phone, email and map integration.
 
 This public repository documents the application's architecture, functionality, engineering decisions and technical implementation as part of my software engineering portfolio.
 
-The application source code is maintained separately in a private repository.
+The application source code is publicly available for technical review and demonstration.
 
 ## Author
 
