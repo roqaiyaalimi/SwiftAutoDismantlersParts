@@ -359,31 +359,33 @@ This application is a functional academic prototype rather than a production-rea
 - Production security and privacy improvements.
 
 
+
 ## Application Screenshots
 
 ### Customer Interface
 
 | Home Screen | Navigation |
 |:---:|:---:|
-| <img src="home-screen.png" width="280"> | <img src="home-navigation.webp" width="280"> |
+| <img src="home-screen.png" width="280"> | <img src="home-navigation.png" width="280"> |
 
 ### Automotive Parts Search
 
-| Vehicle Selection | Part Search |
+| Part Search | Vehicle Selection |
 |:---:|:---:|
-| <img src="vehicle-selection.webp" width="280"> | <img src="part-search.webp" width="280"> |
+| <img src="part-search.png" width="280"> | <img src="vehicle-selection.png" width="280"> |
 
 ### Inventory and Search Results
 
 | Available Parts | Search Results |
 |:---:|:---:|
-| <img src="available-parts.webp" width="280"> | <img src="search-results.webp" width="280"> |
+| <img src="available-parts.png" width="280"> | <img src="search-results.png" width="280"> |
 
 ### Shopping Cart
 
-<img src="shopping-cart.webp" width="280">
+<img src="shopping-cart.png" width="280">
 
 Stock-aware quantity management and automatic price calculations.
+
 
 
 ## Repository Purpose
